@@ -211,7 +211,7 @@
     },
     "global": {
       "title": "Perspective internationale",
-      "body": "Quadrilingue (FR/EN/ES/IT), citoyen européen, liens familiaux en Suisse. Études à Turin, Montréal et Madrid. Ouvert aux échanges professionnels sur les marchés suisse et européen.",
+      "body": "Quadrilingue (FR/EN/ES/IT). Études à Turin, Montréal et Madrid. Ouvert aux échanges professionnels sur les marchés suisse et européen.",
       "_title_ui_translated": true
     }
   },
@@ -259,7 +259,7 @@
     "headline": "CPA · Contrôleur financier adjoint",
     "_headline_ui_translated": true,
     "profile_quote": "\"Je suis CPA et Contrôleur Financier Adjoint, opérant à l'intersection de la comptabilité et de l'architecture des systèmes. Mon nord est l'oblitération totale des flux de travail manuels obsolètes.\"",
-    "profile_sub": "William Seguin traduit aisément entre l'informatique (JSON) et la finance (PCGR), et considère que l'élimination des tâches manuelles fastidieuses est un prérequis à une culture d'entreprise forte. Détenteur de la citoyenneté européenne et ayant des liens familiaux en Suisse, il conserve une connexion naturelle avec le marché suisse et européen.",
+    "profile_sub": "William Seguin traduit aisément entre l'informatique (JSON) et la finance (PCGR), et considère que l'élimination des tâches manuelles fastidieuses est un prérequis à une culture d'entreprise forte.",
     "skills": {
       "systems_label": "Systèmes & Outils",
       "systems_body": "Microsoft Power Query · Google Apps Script · NetSuite · Microsoft Excel",

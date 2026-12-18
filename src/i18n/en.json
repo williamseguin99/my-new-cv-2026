@@ -196,7 +196,7 @@
     },
     "global": {
       "title": "Global Perspective",
-      "body": "Quadrilingual (FR/EN/ES/IT), EU citizen, family ties in Switzerland. Studied in Turin, Montreal, and Madrid. Open to professional exchanges within the Swiss and European market."
+      "body": "Quadrilingual (FR/EN/ES/IT). Studied in Turin, Montreal, and Madrid. Open to professional exchanges within the Swiss and European market."
     }
   },
   "contact": {
@@ -238,7 +238,7 @@
     "section_experience": "Work Experience",
     "headline": "CPA · Assistant Financial Controller",
     "profile_quote": "\"I'm a CPA and Assistant Financial Controller who operates at the intersection of accounting and systems architecture. My north is the total obliteration of legacy manual workflows.\"",
-    "profile_sub": "William Seguin translates fluently between IT (JSON) and finance (GAAP), and believes removing tedious manual work is a prerequisite for strong company culture. Holding EU citizenship and family ties in Switzerland, he maintains a natural connection to the Swiss and European market.",
+    "profile_sub": "William Seguin translates fluently between IT (JSON) and finance (GAAP), and believes removing tedious manual work is a prerequisite for strong company culture.",
     "skills": {
       "systems_label": "Systems & Tools",
       "systems_body": "Microsoft Power Query · Google Apps Script · NetSuite · Microsoft Excel",

@@ -211,7 +211,7 @@
     },
     "global": {
       "title": "Perspectiva global",
-      "body": "Cuadrilingüe (FR/EN/ES/IT), ciudadano europeo, vínculos familiares en Suiza. Estudios en Turín, Montréal y Madrid. Abierto a intercambios profesionales en los mercados suizo y europeo.",
+      "body": "Cuadrilingüe (FR/EN/ES/IT). Estudios en Turín, Montréal y Madrid. Abierto a intercambios profesionales en los mercados suizo y europeo.",
       "_title_ui_translated": true
     }
   },
@@ -259,7 +259,7 @@
     "headline": "CPA · Controller Financiero Adjunto",
     "_headline_ui_translated": true,
     "profile_quote": "\"Soy un CPA y Controller Financiero Adjunto que opera en la intersección entre la contabilidad y la arquitectura de sistemas. Mi Norte es la obliteración total de los flujos de trabajo manuales obsoletos.\"",
-    "profile_sub": "William Seguin traduce con fluidez entre TI (JSON) y finanzas (IFRS), y cree que eliminar el trabajo manual tedioso es un requisito indispensable para una cultura empresarial sólida. Con ciudadanía de la UE y familia en Suiza, mantiene una conexión natural con el mercado suizo y europeo.",
+    "profile_sub": "William Seguin traduce con fluidez entre TI (JSON) y finanzas (IFRS), y cree que eliminar el trabajo manual tedioso es un requisito indispensable para una cultura empresarial sólida.",
     "skills": {
       "systems_label": "Sistemas y Herramientas",
       "systems_body": "Microsoft Power Query · Google Apps Script · NetSuite · Microsoft Excel",
