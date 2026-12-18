@@ -34,9 +34,19 @@
     "section_label": "Expérience",
     "section_heading": "Carrière",
     "_ui_translated": true,
+    "contract_label": "Contractuel",
+    "fractional": {
+      "title": "Contrôleur fractionnaire",
+      "referral": "Recommandé par le président du Belvoir pour reprendre en main la gestion financière de Signé Local.",
+      "pdf_bullets": [
+        "Signé Local : supervision financière de quatre boutiques physiques et d'une plateforme e-commerce ; suivi des stocks, prévisions, rapprochement des fonds et améliorations opérationnelles.",
+        "Le Belvoir : tenue de livres courante et rapprochement des transactions ; budgets, prévisions et projections pour soutenir la croissance.",
+        "Le Belvoir : planification fiscale, économies d'impôt et conformité."
+      ]
+    },
     "roles": {
       "alan_allman": {
-        "title": "Contrôleur par intérim (temporaire)",
+        "title": "Contrôleur par intérim",
         "company": "Alan Allman Associates (WE+ Canada)",
         "dates": "juin 2026 – déc. 2026",
         "bullets": [

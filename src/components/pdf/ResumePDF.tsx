@@ -291,13 +291,6 @@ const S = StyleSheet.create({
     color: C.accent,
     textAlign: "right",
   },
-  expCompany: {
-    fontSize: 8,
-    fontFamily: FONT_FAMILY,
-    fontWeight: 400,
-    color: C.primary,
-    marginBottom: 3,
-  },
   bulletRow: {
     flexDirection: "row",
     gap: 4,
@@ -324,10 +317,62 @@ const S = StyleSheet.create({
     borderBottomColor: C.divider,
     marginBottom: 8,
   },
+  expCompanyRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    alignItems: "center",
+    marginBottom: 3,
+  },
+  expCompanyInline: {
+    fontSize: 8,
+    fontFamily: FONT_FAMILY,
+    fontWeight: 400,
+    color: C.primary,
+    textDecoration: "none",
+  },
+  expCompanySep: {
+    fontSize: 8,
+    fontFamily: FONT_FAMILY,
+    fontWeight: 400,
+    color: C.primary,
+    marginHorizontal: 3,
+  },
+  contractBadge: {
+    marginLeft: 5,
+    borderWidth: 0.5,
+    borderColor: C.accent,
+    borderRadius: 2.5,
+    paddingHorizontal: 3,
+    paddingTop: 1,
+    paddingBottom: 0.5,
+  },
+  contractBadgeText: {
+    fontSize: 5.5,
+    fontFamily: FONT_BOLD,
+    fontWeight: 700,
+    color: C.primary,
+    textTransform: "uppercase",
+    letterSpacing: 0.6,
+  },
+  referralBox: {
+    borderLeftWidth: 1.5,
+    borderLeftColor: C.accent,
+    paddingLeft: 5,
+    marginBottom: 3,
+  },
+  referralText: {
+    fontSize: 7.5,
+    fontFamily: FONT_BOLD,
+    fontWeight: 700,
+    color: C.primary,
+    lineHeight: 1.35,
+  },
 });
 
 // ─── Static URL config (not text content — not from dict) ─────────────────
-const ROLE_URLS: Record<string, string> = {
+type RoleKey = keyof Dictionary["career"]["roles"];
+
+const ROLE_URLS: Partial<Record<RoleKey, string>> = {
   humanise: "https://www.humanise.world/",
   signe_local: "https://www.signelocal.com",
   belvoir: "https://www.manoirs.ca",
@@ -337,13 +382,47 @@ const ROLE_URLS: Record<string, string> = {
   public_outreach: "https://www.publicoutreachgroup.com",
 };
 
-const ROLE_KEYS = [
-  "alan_allman",
-  "humanise",
-  "signe_local",
-  "belvoir",
-  "renovco",
-] as const;
+interface PdfEntry {
+  id: string;
+  title: string;
+  dates: string;
+  employers: { name: string; url?: string }[];
+  contract?: boolean;
+  referral?: string;
+  bullets: string[];
+}
+
+// Le Belvoir and Signé Local stay separate cards on the website but are
+// combined into a single fractional-controller entry in the PDF.
+function buildPdfEntries(dict: Dictionary): PdfEntry[] {
+  const { roles, fractional } = dict.career;
+  const single = (key: RoleKey, contract = false): PdfEntry => ({
+    id: key,
+    title: roles[key].title,
+    dates: roles[key].dates,
+    employers: [{ name: roles[key].company, url: ROLE_URLS[key] }],
+    contract,
+    bullets: roles[key].bullets,
+  });
+
+  return [
+    single("alan_allman", true),
+    single("humanise"),
+    {
+      id: "fractional",
+      title: fractional.title,
+      dates: roles.belvoir.dates,
+      employers: [
+        { name: roles.belvoir.company, url: ROLE_URLS.belvoir },
+        { name: roles.signe_local.company, url: ROLE_URLS.signe_local },
+      ],
+      contract: true,
+      referral: fractional.referral,
+      bullets: fractional.pdf_bullets,
+    },
+    single("renovco"),
+  ];
+}
 
 const SCHOOL_KEYS = ["sherbrooke", "hec", "uc3m", "jean_giono"] as const;
 
@@ -481,6 +560,7 @@ function RightColumn({ dict }: { dict: Dictionary }) {
   const langPills = (dict.pdf.skills.languages_body as string)
     .split(" · ")
     .map((entry) => entry.split("(")[0].trim());
+  const entries = buildPdfEntries(dict);
 
   return (
     <View style={S.rightCol}>
@@ -502,30 +582,44 @@ function RightColumn({ dict }: { dict: Dictionary }) {
 
       {/* Experience */}
       <SectionHeading label={dict.pdf.section_experience} />
-      {ROLE_KEYS.map((key, i) => {
-        const role = dict.career.roles[key];
-        const bullets = role.bullets as string[];
-        const url = ROLE_URLS[key];
-        return (
-          <View key={key} style={S.expEntry} wrap={false}>
-            <View style={S.expHeader}>
-              <Text style={S.expTitle}>{sanitize(role.title)}</Text>
-              <Text style={S.expDate}>{sanitize(role.dates)}</Text>
-            </View>
-            {url ? (
-              <Link src={url} style={S.expCompany}>
-                {sanitize(role.company)}
-              </Link>
-            ) : (
-              <Text style={S.expCompany}>{sanitize(role.company)}</Text>
-            )}
-            {bullets.map((b, j) => (
-              <Bullet key={j} text={b} />
-            ))}
-            {i < ROLE_KEYS.length - 1 && <View style={S.expDivider} />}
+      {entries.map((entry, i) => (
+        <View key={entry.id} style={S.expEntry} wrap={false}>
+          <View style={S.expHeader}>
+            <Text style={S.expTitle}>{sanitize(entry.title)}</Text>
+            <Text style={S.expDate}>{sanitize(entry.dates)}</Text>
           </View>
-        );
-      })}
+          <View style={S.expCompanyRow}>
+            {entry.employers.map((emp, j) => (
+              <View key={emp.name} style={{ flexDirection: "row" }}>
+                {j > 0 && <Text style={S.expCompanySep}>{"·"}</Text>}
+                {emp.url ? (
+                  <Link src={emp.url} style={S.expCompanyInline}>
+                    {sanitize(emp.name)}
+                  </Link>
+                ) : (
+                  <Text style={S.expCompanyInline}>{sanitize(emp.name)}</Text>
+                )}
+              </View>
+            ))}
+            {entry.contract && (
+              <View style={S.contractBadge}>
+                <Text style={S.contractBadgeText}>
+                  {sanitize(dict.career.contract_label)}
+                </Text>
+              </View>
+            )}
+          </View>
+          {entry.referral && (
+            <View style={S.referralBox}>
+              <Text style={S.referralText}>{sanitize(entry.referral)}</Text>
+            </View>
+          )}
+          {entry.bullets.map((b, j) => (
+            <Bullet key={j} text={b} />
+          ))}
+          {i < entries.length - 1 && <View style={S.expDivider} />}
+        </View>
+      ))}
     </View>
   );
 }

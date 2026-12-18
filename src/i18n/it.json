@@ -34,9 +34,19 @@
     "section_label": "Esperienza",
     "section_heading": "Carriera",
     "_ui_translated": true,
+    "contract_label": "A contratto",
+    "fractional": {
+      "title": "Controller frazionale",
+      "referral": "Incaricato della gestione finanziaria di Signé Local su segnalazione del presidente di Le Belvoir.",
+      "pdf_bullets": [
+        "Signé Local: supervisione finanziaria di quattro negozi fisici e di una piattaforma e-commerce; monitoraggio delle scorte, previsioni, riconciliazione dei fondi e miglioramenti operativi.",
+        "Le Belvoir: contabilità corrente e riconciliazione delle transazioni; budget, previsioni e proiezioni a supporto della crescita.",
+        "Le Belvoir: pianificazione fiscale, risparmi d'imposta e conformità normativa."
+      ]
+    },
     "roles": {
       "alan_allman": {
-        "title": "Controller ad interim (temporaneo)",
+        "title": "Controller ad interim",
         "company": "Alan Allman Associates (WE+ Canada)",
         "dates": "giu. 2026 – dic. 2026",
         "bullets": [

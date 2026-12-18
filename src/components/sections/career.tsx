@@ -9,6 +9,10 @@ interface RoleConfig {
   url?: string;
   logo: string;
   image?: string;
+  /** Show the localized contract badge after the employer line. */
+  contract?: boolean;
+  /** Use the shared fractional title and show the referral under the employer line. */
+  fractional?: boolean;
 }
 
 const ROLE_CONFIGS: RoleConfig[] = [
@@ -16,6 +20,7 @@ const ROLE_CONFIGS: RoleConfig[] = [
     key: "alan_allman",
     logo: "/alan-allman-icon.jpg",
     image: "/alan-allman-image.jpg",
+    contract: true,
   },
   {
     key: "humanise",
@@ -27,12 +32,15 @@ const ROLE_CONFIGS: RoleConfig[] = [
     url: "https://www.signelocal.com",
     logo: "/signe-local-logo.jpg",
     image: "/signe-local.jpg",
+    contract: true,
+    fractional: true,
   },
   {
     key: "belvoir",
     url: "https://www.manoirs.ca",
     logo: "/belvoir-logo-dark.png",
     image: "/belvoir-manor-1.avif",
+    contract: true,
   },
   {
     key: "renovco",
@@ -106,7 +114,9 @@ export function Career() {
                         </div>
                         <div className="flex-1 min-w-0">
                           <h3 className="font-bold text-lg text-foreground leading-tight">
-                            {role.title}
+                            {config.fractional
+                              ? dict.career.fractional.title
+                              : role.title}
                           </h3>
                           <div className="flex items-center gap-2 flex-wrap mt-0.5">
                             {config.url ? (
@@ -129,7 +139,23 @@ export function Career() {
                             <span className="text-muted-foreground text-sm">
                               {role.dates}
                             </span>
+                            {config.contract && (
+                              <span
+                                data-contract-badge={config.key}
+                                className="inline-flex items-center rounded-full border border-[#ffba7a] bg-transparent px-2 py-px text-[10px] font-bold uppercase tracking-wider leading-4 text-primary whitespace-nowrap"
+                              >
+                                {dict.career.contract_label}
+                              </span>
+                            )}
                           </div>
+                          {config.fractional && (
+                            <p
+                              data-referral
+                              className="mt-2 border-l-2 border-[#ffba7a] pl-2 text-sm font-bold leading-snug text-primary"
+                            >
+                              {dict.career.fractional.referral}
+                            </p>
+                          )}
                         </div>
                       </div>
 
