@@ -13,6 +13,11 @@ interface RoleConfig {
 
 const ROLE_CONFIGS: RoleConfig[] = [
   {
+    key: "alan_allman",
+    logo: "/alan-allman-icon.jpg",
+    image: "/alan-allman-image.jpg",
+  },
+  {
     key: "humanise",
     logo: "/humanise-icon.jpg",
     image: "/humanise-image.webp",
@@ -61,7 +66,9 @@ export function Career() {
       <div className="content-max">
         <FadeInSection>
           <p className="section-label">{dict.career.section_label}</p>
-          <h2 className="section-heading mb-12">{dict.career.section_heading}</h2>
+          <h2 className="section-heading mb-12">
+            {dict.career.section_heading}
+          </h2>
         </FadeInSection>
 
         <div className="flex flex-col gap-6">
@@ -98,7 +105,9 @@ export function Career() {
                           />
                         </div>
                         <div className="flex-1 min-w-0">
-                          <h3 className="font-bold text-lg text-foreground leading-tight">{role.title}</h3>
+                          <h3 className="font-bold text-lg text-foreground leading-tight">
+                            {role.title}
+                          </h3>
                           <div className="flex items-center gap-2 flex-wrap mt-0.5">
                             {config.url ? (
                               <a
@@ -110,18 +119,29 @@ export function Career() {
                                 {role.company}
                               </a>
                             ) : (
-                              <span className="text-accent font-medium text-sm">{role.company}</span>
+                              <span className="text-accent font-medium text-sm">
+                                {role.company}
+                              </span>
                             )}
-                            <span className="text-muted-foreground text-xs">·</span>
-                            <span className="text-muted-foreground text-sm">{role.dates}</span>
+                            <span className="text-muted-foreground text-xs">
+                              ·
+                            </span>
+                            <span className="text-muted-foreground text-sm">
+                              {role.dates}
+                            </span>
                           </div>
                         </div>
                       </div>
 
                       <ul className="flex flex-col gap-1.5 mt-1">
                         {bullets.map((b, j) => (
-                          <li key={j} className="flex gap-2 text-sm text-muted-foreground leading-relaxed">
-                            <span className="text-accent mt-1.5 flex-shrink-0 text-xs">▪</span>
+                          <li
+                            key={j}
+                            className="flex gap-2 text-sm text-muted-foreground leading-relaxed"
+                          >
+                            <span className="text-accent mt-1.5 flex-shrink-0 text-xs">
+                              ▪
+                            </span>
                             <span>{b}</span>
                           </li>
                         ))}

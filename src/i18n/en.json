@@ -30,14 +30,26 @@
     "section_label": "Experience",
     "section_heading": "Career",
     "roles": {
+      "alan_allman": {
+        "title": "Interim Controller (Temporary)",
+        "company": "Alan Allman Associates (WE+ Canada)",
+        "dates": "Jun 2026 – Dec 2026",
+        "bullets": [
+          "Entrusted with the division's full controllership one month in; supervising 2 accounting technicians and partnering with a dozen roles company-wide.",
+          "Full accounting cycle: month-end close, accruals, payroll, sales tax, intercompany and rolling 13-week cash flow forecasts.",
+          "Supported an external audit: prepared the audit file and gave clear, organized responses to all auditor requests.",
+          "Cut processes from days to hours (agentic collections workflow, Power Query, ERP reports); added AP fraud controls."
+        ]
+      },
       "humanise": {
         "title": "Assistant Financial Controller",
         "company": "Humanise Collective",
-        "dates": "May 2025 – Present",
+        "dates": "May 2025 – May 2026",
         "bullets": [
           "Right hand to financial management for an 8-agency marketing communications group; consolidated monthly reporting and budget variance analysis.",
           "Automation of reports and management tools via PowerQuery and Google Apps Script/Macros.",
-          "Supervision of AP/AR, treasury, inter-company billing, and fee invoicing. Technical env: NetSuite, Excel (PowerQuery), Google Suite."
+          "Supervision of AP/AR, treasury, inter-company billing, and fee invoicing. Technical env: NetSuite, Excel (PowerQuery), Google Suite.",
+          "Assisted with a sales tax audit for one entity by responding to auditor requests."
         ]
       },
       "signe_local": {

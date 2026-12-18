@@ -35,14 +35,26 @@
     "section_heading": "Carrière",
     "_ui_translated": true,
     "roles": {
+      "alan_allman": {
+        "title": "Contrôleur par intérim (temporaire)",
+        "company": "Alan Allman Associates (WE+ Canada)",
+        "dates": "juin 2026 – déc. 2026",
+        "bullets": [
+          "Contrôle financier complet de la division confié dès le deuxième mois ; supervision de 2 techniciens comptables et collaboration avec une douzaine de fonctions de l'entreprise.",
+          "Cycle comptable complet : fin de mois, régularisations, paie, taxes de vente, inter-compagnies et prévisions de trésorerie sur 13 semaines glissantes.",
+          "Participation à un audit externe : montage du dossier et réponses claires et structurées à toutes les demandes des auditeurs.",
+          "Processus ramenés de plusieurs jours à quelques heures (flux agentique d'encaissements clients, Power Query, rapports ERP sur mesure) ; contrôles antifraude aux comptes payables."
+        ]
+      },
       "humanise": {
         "title": "Contrôleur Financier Adjoint",
         "company": "Humanise Collective",
-        "dates": "mai 2025 – présent",
+        "dates": "mai 2025 – mai 2026",
         "bullets": [
           "Bras droit de la direction financière pour la supervision des opérations d'un groupe de 8 agences en communications marketing ; production des résultats financiers mensuels consolidés et explication des écarts budgétaires.",
           "Automatisation des rapports et amélioration des outils de gestion via l'utilisation avancée de PowerQuery et Google Scripts/Macros.",
-          "Supervision des comptes payables et recevables, gestion de la trésorerie (cartes de crédit), facturation inter-compagnies et facturation d'honoraires. Environnement technique : NetSuite, Excel (PowerQuery), Google Suite."
+          "Supervision des comptes payables et recevables, gestion de la trésorerie (cartes de crédit), facturation inter-compagnies et facturation d'honoraires. Environnement technique : NetSuite, Excel (PowerQuery), Google Suite.",
+          "Soutien lors d'une vérification des taxes de vente d'une entité : réponses aux demandes des vérificateurs."
         ]
       },
       "signe_local": {

@@ -35,14 +35,26 @@
     "section_heading": "Trayectoria",
     "_ui_translated": true,
     "roles": {
+      "alan_allman": {
+        "title": "Contralor interino (temporal)",
+        "company": "Alan Allman Associates (WE+ Canada)",
+        "dates": "jun. 2026 – dic. 2026",
+        "bullets": [
+          "Contraloría completa de la división asignada al mes de la incorporación; supervisión de 2 técnicos contables y colaboración con una docena de áreas de la empresa.",
+          "Ciclo contable completo: cierre mensual, devengos, nómina, impuestos sobre ventas, intercompañía y flujo de caja a 13 semanas móviles.",
+          "Participación en una auditoría externa: preparación del expediente de auditoría y respuestas claras y estructuradas a todos los requerimientos de los auditores.",
+          "Procesos reducidos de días a horas (flujo agéntico de cobros de clientes, Power Query, informes ERP a medida); controles antifraude en cuentas por pagar."
+        ]
+      },
       "humanise": {
         "title": "Subcontralor",
         "company": "Humanise Collective",
-        "dates": "mayo 2025 – presente",
+        "dates": "mayo 2025 – mayo 2026",
         "bullets": [
           "Mano derecha de la dirección financiera en la supervisión de operaciones para un grupo multi-entidad de 8 agencias de comunicaciones de marketing; producción de resultados financieros mensuales consolidados y explicación de variaciones presupuestarias.",
           "Automatización de informes y mejora de herramientas de gestión mediante el uso avanzado de PowerQuery y Google Scripts/Macros.",
-          "Supervisión de cuentas por pagar y por cobrar (AP/AR), gestión de tesorería (tarjetas de crédito), facturación intercompañía y facturación de honorarios. Entorno técnico: NetSuite, Excel (PowerQuery), Google Suite."
+          "Supervisión de cuentas por pagar y por cobrar (AP/AR), gestión de tesorería (tarjetas de crédito), facturación intercompañía y facturación de honorarios. Entorno técnico: NetSuite, Excel (PowerQuery), Google Suite.",
+          "Apoyo en una auditoría de impuestos sobre ventas de una entidad, respondiendo a los auditores."
         ]
       },
       "signe_local": {

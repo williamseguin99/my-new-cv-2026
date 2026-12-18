@@ -35,14 +35,26 @@
     "section_heading": "Carriera",
     "_ui_translated": true,
     "roles": {
+      "alan_allman": {
+        "title": "Controller ad interim (temporaneo)",
+        "company": "Alan Allman Associates (WE+ Canada)",
+        "dates": "giu. 2026 – dic. 2026",
+        "bullets": [
+          "Affidata l'intera funzione di controller della divisione dopo un solo mese; supervisione di 2 tecnici contabili e collaborazione con una dozzina di funzioni aziendali.",
+          "Ciclo contabile completo: chiusure mensili, ratei e risconti, paghe, imposte sulle vendite, intercompany e previsioni di cassa a 13 settimane.",
+          "Partecipazione a una revisione contabile esterna: preparazione della documentazione di revisione e risposte chiare e strutturate a tutte le richieste dei revisori.",
+          "Processi ridotti da giorni a ore (flusso agentico per gli incassi clienti, Power Query, report ERP personalizzati); controlli antifrode sulla contabilità fornitori."
+        ]
+      },
       "humanise": {
         "title": "Vice Controller",
         "company": "Humanise Collective",
-        "dates": "mag. 2025 – presente",
+        "dates": "mag. 2025 – mag. 2026",
         "bullets": [
           "Braccio destro della direzione finanziaria per la supervisione delle operazioni di un gruppo multi-entità di 8 agenzie di comunicazione marketing; produzione dei risultati finanziari mensili consolidati e spiegazione degli scostamenti dal budget.",
           "Automazione dei report e miglioramento degli strumenti di gestione attraverso l'uso avanzato di PowerQuery e Google Scripts/Macros.",
-          "Supervisione della contabilità fornitori e clienti, gestione della tesoreria (carte di credito), fatturazione intercompany e fatturazione onorari. Ambiente tecnico: NetSuite, Excel (PowerQuery), Google Suite."
+          "Supervisione della contabilità fornitori e clienti, gestione della tesoreria (carte di credito), fatturazione intercompany e fatturazione onorari. Ambiente tecnico: NetSuite, Excel (PowerQuery), Google Suite.",
+          "Supporto a una verifica fiscale sulle imposte sulle vendite di un'entità del gruppo, rispondendo alle richieste dei verificatori."
         ]
       },
       "signe_local": {
@@ -246,7 +258,7 @@
       "accounting_body": "Contabilità multi-entità · Analisi degli scostamenti · Reportistica finanziaria · Conformità fiscale · Preparazione del budget · Gestione della tesoreria",
       "_accounting_note": "Translated from EN fallback; no Italian version in LinkedIn export",
       "process_label": "Processi",
-      "process_body": "Automazione dei processi · Modellazione dei processi · Pianificazione strategica · Gestione dei progetti",
+      "process_body": "Automazione e modellazione dei processi · Pianificazione strategica · Gestione progetti",
       "_process_note": "Translated from EN fallback; no Italian version in LinkedIn export",
       "languages_label": "Lingue",
       "languages_body": "Francese (madrelingua) · Italiano (madrelingua) · Inglese (professionale) · Spagnolo (professionale)",
@@ -257,7 +269,7 @@
       "poetry_body": "Concorso internazionale di poesia in lingua francese (nov. 2016), Ministero dell'Istruzione Nazionale francese. Oltre 100.000 partecipanti di età compresa tra 15 e 25 anni da tutti i paesi.",
       "_poetry_note": "Translated from EN fallback; LinkedIn Honors.csv description is in French only.",
       "cpa_title": "CPA Québec — Dicembre 2025",
-      "cpa_body": "Designazione di Revisore Contabile Certificato, CPA Québec.",
+      "cpa_body": "Titolo di CPA rilasciato da CPA Québec.",
       "_cpa_ui_translated": true
     },
     "download_aria": "Scarica il CV in PDF",

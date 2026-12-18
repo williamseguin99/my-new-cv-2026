@@ -47,14 +47,16 @@ function formatEducationNote(key: (typeof SCHOOL_KEYS)[number], note?: string) {
   if (!note) return "";
   if (key !== "jean_giono") return note;
 
-  return note
-    // Remove any GPA parenthetical, e.g. "(≈ 4.3 GPA)" or "(H 4.3 GPA)"
-    .replace(/\s*\([^)]*GPA[^)]*\)\.?/gi, ".")
-    // Remove committee date ranges in parentheses, e.g. "(2016–17)"
-    .replace(/\s*\(\d{4}\s*[–-]\s*\d{2}\)\b/g, "")
-    .replace(/\s{2,}/g, " ")
-    .replace(/\s+\./g, ".")
-    .trim();
+  return (
+    note
+      // Remove any GPA parenthetical, e.g. "(≈ 4.3 GPA)" or "(H 4.3 GPA)"
+      .replace(/\s*\([^)]*GPA[^)]*\)\.?/gi, ".")
+      // Remove committee date ranges in parentheses, e.g. "(2016–17)"
+      .replace(/\s*\(\d{4}\s*[–-]\s*\d{2}\)\b/g, "")
+      .replace(/\s{2,}/g, " ")
+      .replace(/\s+\./g, ".")
+      .trim()
+  );
 }
 
 // ─── Color tokens ─────────────────────────────────────────────────────────
@@ -336,11 +338,11 @@ const ROLE_URLS: Record<string, string> = {
 };
 
 const ROLE_KEYS = [
+  "alan_allman",
   "humanise",
   "signe_local",
   "belvoir",
   "renovco",
-  "elections_canada",
 ] as const;
 
 const SCHOOL_KEYS = ["sherbrooke", "hec", "uc3m", "jean_giono"] as const;
@@ -369,9 +371,18 @@ function Bullet({ text }: { text: string }) {
 
 function LeftColumn({ dict }: { dict: Dictionary }) {
   const skills = [
-    { label: dict.pdf.skills.systems_label, body: dict.pdf.skills.systems_body },
-    { label: dict.pdf.skills.accounting_label, body: dict.pdf.skills.accounting_body },
-    { label: dict.pdf.skills.process_label, body: dict.pdf.skills.process_body },
+    {
+      label: dict.pdf.skills.systems_label,
+      body: dict.pdf.skills.systems_body,
+    },
+    {
+      label: dict.pdf.skills.accounting_label,
+      body: dict.pdf.skills.accounting_body,
+    },
+    {
+      label: dict.pdf.skills.process_label,
+      body: dict.pdf.skills.process_body,
+    },
   ];
 
   return (
@@ -418,15 +429,16 @@ function LeftColumn({ dict }: { dict: Dictionary }) {
       <SectionHeading label={dict.pdf.section_education} />
       {SCHOOL_KEYS.map((key) => {
         const school = dict.education.schools[key];
-        const note = formatEducationNote(key, school.notes as string | undefined);
+        const note = formatEducationNote(
+          key,
+          school.notes as string | undefined,
+        );
         return (
           <View key={key} style={S.eduEntry}>
             <Text style={S.eduInstitution}>{sanitize(school.institution)}</Text>
             <Text style={S.eduCredential}>{sanitize(school.credential)}</Text>
             <Text style={S.eduDate}>{sanitize(school.dates)}</Text>
-            {note ? (
-              <Text style={S.eduNote}>{sanitize(note)}</Text>
-            ) : null}
+            {note ? <Text style={S.eduNote}>{sanitize(note)}</Text> : null}
           </View>
         );
       })}
@@ -475,13 +487,9 @@ function RightColumn({ dict }: { dict: Dictionary }) {
       {/* Summary */}
       <SectionHeading label={dict.pdf.section_profile} />
       <View style={S.summaryBox}>
-        <Text style={S.summaryText}>
-          {sanitize(dict.pdf.profile_quote)}
-        </Text>
+        <Text style={S.summaryText}>{sanitize(dict.pdf.profile_quote)}</Text>
       </View>
-      <Text style={S.summarySubText}>
-        {sanitize(dict.pdf.profile_sub)}
-      </Text>
+      <Text style={S.summarySubText}>{sanitize(dict.pdf.profile_sub)}</Text>
 
       {/* Language tags */}
       <View style={S.langRow}>
